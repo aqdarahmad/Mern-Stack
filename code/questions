@@ -1,0 +1,15 @@
+
+
+لما اعمل 
+function Car(brand,color,id){
+    this.brand=brand;
+    this.color=color;
+    this.id=id;
+}
+const car1= new Car("BNW","BLACK",1);
+const car2= new Car("PORSCHE","RED",2);
+car1.rating = 1000;
+الrating بينضاف عالبروتوتايب الخاص ب car 1
+لما اعمل 
+University.prototype.rating=30;
+وبعدين اعمل console.log (car2) المفروض يطبع انه car2 اخر قيمه انا دخلتها 

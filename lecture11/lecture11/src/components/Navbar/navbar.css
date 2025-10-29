@@ -1,0 +1,26 @@
+.navbar{
+    background-color: blueviolet;
+    color:white;
+    padding: 1rem 2rem;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+
+    .logo{
+        font-size: 2rem;
+        color:white
+    }
+
+    .links{
+        list-style-type: none;
+        color:white;
+        display: flex;
+        gap:1rem;
+        
+        .link{
+            cursor: pointer;
+        }
+    }
+}

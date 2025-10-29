@@ -1,0 +1,14 @@
+{
+  "posts": [
+    {
+      "title": "Updated",
+      "body": "New content",
+      "id": "1"
+    },
+    {
+      "title": "Updated",
+      "body": "New content",
+      "id": "2"
+    }
+  ]
+}

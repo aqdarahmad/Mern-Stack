@@ -1,0 +1,19 @@
+.student-card {
+    display: grid;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  margin: 10px;
+  background-color: #f9f9f9;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  max-width: 300px;
+  font-family: Arial, sans-serif;
+  display: inline-table;
+  gap: 8px;
+ 
+}
+
+.student-card span.label {
+  font-weight: bold;
+  color: #333;
+}
